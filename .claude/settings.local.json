@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(openspec new:*)",
+      "Bash(openspec list:*)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions:*)",
+      "Bash(npx jest:*)",
+      "Bash(python test_reverse.py)",
+      "Bash(python:*)",
+      "Bash(powershell -Command \"\\(Get-Content 'D:/Projects/skills/openspec-pro/openspec/changes/superpowers-integration/tasks.md'\\) -replace '\\\\[ \\\\] 5\\\\.2', '[x] 5.2' | Set-Content 'D:/Projects/skills/openspec-pro/openspec/changes/superpowers-integration/tasks.md'\")",
+      "Bash(powershell -Command \"\\(Get-Content 'D:/Projects/skills/openspec-pro/openspec/changes/superpowers-integration/tasks.md'\\) -replace '\\\\[ \\\\] 6\\\\.4', '[x] 6.4' | Set-Content 'D:/Projects/skills/openspec-pro/openspec/changes/superpowers-integration/tasks.md'\")",
+      "Bash(git init:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
